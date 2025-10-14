@@ -25,6 +25,7 @@ Après avoir mis à jour les données marquées par la balise TODO dans le code,
 <img width="745" height="452" alt="rp11" src="https://github.com/user-attachments/assets/e59c0c58-d705-4ab4-856b-5940a273c884" />
 
 → IP : 172.18.32.68
+→ new ip: 172.18.32.41
 
 ### 2. Démarreage SSH avec la commande `service ssh start`
 <img width="523" height="90" alt="rp" src="https://github.com/user-attachments/assets/44f0db34-ce1f-448a-ad72-716c0d2e4c86" />
